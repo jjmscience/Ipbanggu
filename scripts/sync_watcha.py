@@ -16,10 +16,15 @@ MAX_PAGES = 5
 PAGE_SIZE = 20
 
 DATA_FILE = "data/watcha_feed.json"
-COOKIE = os.environ.get("WATCHA_COOKIE", "")
+COOKIE = os.environ.get("WATCHA_COOKIE", "").strip()
+if COOKIE.lower().startswith("cookie:"):
+    COOKIE = COOKIE[7:].strip()
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/vnd.frograms+json;version=21.0.0",
+    "Referer": "https://pedia.watcha.com/",
+    "Origin": "https://pedia.watcha.com",
     "x-watcha-client": "watcha-WebApp",
     "x-watcha-client-version": "2.1.0",
     "x-watcha-client-language": "ko",
