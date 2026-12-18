@@ -1,0 +1,743 @@
+{
+  "movies": [
+    {
+      "ratings": {
+        "정지민": 4.5,
+        "최영서": 5,
+        "서우석": 4.5,
+        "주원우": 5
+      },
+      "genre": "애니메이션 · 판타지",
+      "originalTitle": "Spirited Away",
+      "roundId": "round-1",
+      "order": 1,
+      "watchedBy": [
+        "최영서",
+        "주원우",
+        "서우석",
+        "정지민"
+      ],
+      "roundTitle": "1회차 - 최애 영화 공유하기",
+      "director": "미야자키 하야오",
+      "deadline": "2026-08-30",
+      "notes": "",
+      "status": "완료",
+      "type": "주간 영화",
+      "reviews": [
+        {
+          "member": "정지민",
+          "id": "rev-1794575929561",
+          "date": "2026-11-13",
+          "text": "마법에 준하는 상상력"
+        },
+        {
+          "member": "주원우",
+          "text": "두고두고 회자될 애니메이션계의 최고 걸작.",
+          "date": "2026-11-13",
+          "id": "rev-1794575943160"
+        }
+      ],
+      "runtime": "125분",
+      "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+      "title": "센과 치히로의 행방불명",
+      "year": "2001",
+      "id": "m-1"
+    },
+    {
+      "director": "토드 필립스",
+      "deadline": "2026-09-06",
+      "genre": "드라마 · 뮤지컬 · 범죄",
+      "order": 2,
+      "watchedBy": [
+        "정지민",
+        "최영서",
+        "서우석",
+        "주원우"
+      ],
+      "reviews": [
+        {
+          "member": "정지민",
+          "id": "rev-1794575985894",
+          "date": "2026-11-13",
+          "text": "조커는 신도 종교도 아니다"
+        }
+      ],
+      "runtime": "138분",
+      "roundTitle": "1회차 - 최애 영화 공유하기",
+      "notes": "정지민이 이걸 왜 좋아하는지 이해할 수 없슴.",
+      "status": "완료",
+      "type": "주간 영화",
+      "ratings": {
+        "정지민": 4,
+        "최영서": 3.5,
+        "서우석": 4.5,
+        "주원우": 3.5
+      },
+      "roundId": "round-1",
+      "originalTitle": "Joker: Folie à Deux",
+      "poster": "https://image.tmdb.org/t/p/w500/if8QiqCI7WAGImKcJCfzp6VTyKA.jpg",
+      "title": "조커 : 폴리 아 되",
+      "year": "2024",
+      "id": "m-2"
+    },
+    {
+      "roundId": "round-1",
+      "year": "1988",
+      "order": 3,
+      "genre": "드라마 · 로맨스",
+      "poster": "https://image.tmdb.org/t/p/w500/8SRUfRUi6x4O68n0VCbDNRa6iGL.jpg",
+      "ratings": {
+        "주원우": 4,
+        "서우석": 4.5,
+        "최영서": 4.5,
+        "정지민": 4.5
+      },
+      "notes": "",
+      "status": "완료",
+      "watchedBy": [
+        "주원우",
+        "최영서",
+        "정지민",
+        "서우석"
+      ],
+      "type": "주간 영화",
+      "reviews": [
+        {
+          "date": "2026-11-13",
+          "text": "알프레도 같은 어른이 어른이 된 내 곁에도 있었으면",
+          "member": "정지민",
+          "id": "rev-1794576015510"
+        }
+      ],
+      "deadline": "2026-09-13",
+      "id": "m-3",
+      "runtime": "155분",
+      "director": "쥬세페 토르나토레",
+      "roundTitle": "1회차 - 최애 영화 공유하기",
+      "title": "시네마 천국",
+      "originalTitle": "Nuovo Cinema Paradiso"
+    },
+    {
+      "roundId": "round-1",
+      "roundTitle": "1회차 - 최애 영화 공유하기",
+      "ratings": {
+        "최영서": 4.5,
+        "서우석": 4.5,
+        "주원우": 3.5,
+        "정지민": 4.5
+      },
+      "originalTitle": "Casablanca",
+      "deadline": "2026-09-20",
+      "director": "마이클 커티즈",
+      "title": "카사블랑카",
+      "id": "m-4",
+      "reviews": [
+        {
+          "id": "rev-1794576043202",
+          "date": "2026-11-13",
+          "member": "정지민",
+          "text": "전쟁의 비극으로 사랑의 아련함을 강화하는 필승법"
+        }
+      ],
+      "type": "주간 영화",
+      "genre": "드라마 · 로맨스",
+      "runtime": "102분",
+      "watchedBy": [
+        "정지민",
+        "최영서",
+        "주원우",
+        "서우석"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/5K7cOHoay2mZusSLezBOY0Qxh8a.jpg",
+      "order": 4,
+      "status": "완료",
+      "year": "1942",
+      "notes": "이때까지 다음 모임 호스트 정하기, 다음 모임 함께할 게스트 및 신규 회원 논의가 이루어져야한다"
+    },
+    {
+      "id": "m-5",
+      "title": "가능한 사랑",
+      "status": "완료",
+      "watchedBy": [
+        "정지민",
+        "최영서",
+        "주원우",
+        "서우석"
+      ],
+      "ratings": {
+        "주원우": 4,
+        "최영서": 4.5,
+        "서우석": 4.5,
+        "정지민": 4.5
+      },
+      "poster": "https://image.tmdb.org/t/p/w500/7UAzxqezg5yvZyK3k62wOAzg0Zs.jpg",
+      "roundId": "round-1",
+      "type": "대면 모임",
+      "roundTitle": "1회차 - 최애 영화 공유하기",
+      "notes": "CGV 압구정 4관 13:20 / 빨대포차 5시 / 27(일) 까지 체험판 멤버들 초대",
+      "originalTitle": "Possible Love",
+      "genre": "드라마",
+      "director": "이창동",
+      "order": 5,
+      "runtime": "140분",
+      "year": "2026",
+      "deadline": "2026-09-24",
+      "reviews": [
+        {
+          "id": "rev-1794576086356",
+          "date": "2026-11-13",
+          "member": "정지민",
+          "text": "타인에 대한 완전한 이해를 바라는 사람은 그것이 선의든 악의든 간에 불가능하다는 것을 깨닫게 되고, 그것이 사랑의 토대가 된다. 사랑은 완전한 이해를 필요로 하는 것이 아니라 그저 옆에 있어주기를 바라는 것이다."
+        }
+      ]
+    },
+    {
+      "director": "루크레시아 마르텔",
+      "deadline": "2026-10-04",
+      "runtime": "115분",
+      "status": "완료",
+      "notes": "drive에 있는 파일(영어 자막) 또는 https://tvmon1.com/movie/13148 (한글 자막)에서 감상 혹은 https://tvwiki51.net/movie/13148",
+      "roundTitle": "2회차 - 영서가 보고싶은 영화들",
+      "type": "주간 영화",
+      "reviews": [
+        {
+          "id": "rev-1794576129769",
+          "member": "정지민",
+          "text": "네오포비아와 네오필리아에 대한 감각적 경험",
+          "date": "2026-11-13"
+        }
+      ],
+      "genre": "드라마 · 역사",
+      "poster": "https://image.tmdb.org/t/p/w500/zlGDEA6ZM3fKt8iX23LQ8hOmUB.jpg",
+      "year": "2017",
+      "order": 6,
+      "ratings": {
+        "최영서": 4.5,
+        "주원우": 3,
+        "서우석": 3.5,
+        "정지민": 3.5
+      },
+      "title": "자마",
+      "roundId": "round-2",
+      "originalTitle": "Zama",
+      "id": "m-6",
+      "watchedBy": [
+        "정지민",
+        "서우석",
+        "주원우",
+        "최영서"
+      ]
+    },
+    {
+      "notes": "",
+      "ratings": {
+        "서우석": 4,
+        "최영서": 4,
+        "주원우": 4,
+        "정지민": 4.5
+      },
+      "roundId": "round-2",
+      "status": "완료",
+      "id": "m-7",
+      "order": 7,
+      "poster": "https://image.tmdb.org/t/p/w500/f0S7Z9v0cEXmsIwSfqBg6dVVx4m.jpg",
+      "genre": "드라마 · 전쟁",
+      "director": "폴커 슐뢴도르프",
+      "roundTitle": "2회차 - 영서가 보고싶은 영화들",
+      "deadline": "2026-10-11",
+      "year": "1979",
+      "title": "양철북",
+      "watchedBy": [
+        "주원우",
+        "정지민",
+        "최영서",
+        "서우석"
+      ],
+      "runtime": "142분",
+      "reviews": [
+        {
+          "member": "정지민",
+          "id": "rev-1794576167343",
+          "text": "초음파와 양철북, 총과 방패를 들고 살아내는 전쟁통",
+          "date": "2026-11-13"
+        },
+        {
+          "member": "주원우",
+          "id": "rev-1794576182077",
+          "text": "야만의 시대를 향해 내지르는 가장 날카롭고도 순수한 파음.",
+          "date": "2026-11-13"
+        }
+      ],
+      "originalTitle": "Die Blechtrommel (The Tin Drum)",
+      "type": "주간 영화"
+    },
+    {
+      "order": 8,
+      "reviews": [
+        {
+          "id": "rev-1794576222718",
+          "date": "2026-11-13",
+          "member": "정지민",
+          "text": "‘신은 자신의 선물을 좌우 양편에다 갈라서 베풀어 놓았다’ 라는 주장에 찬성하는 쪽으로 마음이 확실하게 기울어져 갑니다. 우리의 희망을 부추기고 욕망을 자극하는 삶의 상황들은 서로 반대편에 놓여 있는지라, 우리가 그중 어느 한쪽으로 다가가면 자연히 나머지 다른 쪽으로부터는 멀어지게끔 되어 있어요. - 새뮤얼 존슨 [라셀라스] 中"
+        }
+      ],
+      "genre": "공포 · 드라마",
+      "runtime": "124분",
+      "director": "안제이 주와프스키",
+      "deadline": "2026-10-18",
+      "notes": "",
+      "id": "m-8",
+      "watchedBy": [
+        "주원우",
+        "서우석",
+        "최영서",
+        "정지민"
+      ],
+      "status": "완료",
+      "ratings": {
+        "서우석": 3,
+        "주원우": 3.5,
+        "최영서": null,
+        "정지민": 4
+      },
+      "roundTitle": "2회차 - 영서가 보고싶은 영화들",
+      "roundId": "round-2",
+      "year": "1981",
+      "type": "주간 영화",
+      "title": "포제션",
+      "originalTitle": "Possession",
+      "poster": "https://image.tmdb.org/t/p/w500/gtseOQqh2nPIdTNsZB3iWTfafct.jpg"
+    },
+    {
+      "originalTitle": "All About Eve",
+      "title": "이브의 모든 것",
+      "poster": "https://image.tmdb.org/t/p/w500/blBzZaatPWVuWpXEnPscMA4Xp6m.jpg",
+      "deadline": "2026-10-25",
+      "director": "조셉 L. 멘키위즈",
+      "roundTitle": "2회차 - 영서가 보고싶은 영화들",
+      "roundId": "round-2",
+      "ratings": {
+        "최영서": 4.5,
+        "서우석": 3.5,
+        "주원우": 2.5,
+        "정지민": 4
+      },
+      "status": "완료",
+      "notes": "",
+      "year": "1950",
+      "type": "주간 영화",
+      "id": "m-9",
+      "order": 9,
+      "runtime": "138분",
+      "reviews": [
+        {
+          "text": "그래 이브야 오늘 하루도 화이팅",
+          "id": "rev-1794576264369",
+          "date": "2026-11-13",
+          "member": "정지민"
+        }
+      ],
+      "watchedBy": [
+        "주원우",
+        "서우석",
+        "최영서",
+        "정지민"
+      ],
+      "genre": "드라마"
+    },
+    {
+      "roundTitle": "2회차 - 영서가 보고싶은 영화들",
+      "deadline": "2026-11-01",
+      "poster": "https://image.tmdb.org/t/p/w500/3m9uXlDfrNXERDMGCcVlJrOF7mn.jpg",
+      "director": "대니 보일",
+      "year": "1996",
+      "roundId": "round-2",
+      "type": "대면 모임",
+      "title": "트레인스포팅",
+      "status": "완료",
+      "ratings": {
+        "서우석": 3.5,
+        "주원우": null,
+        "최영서": 3.5,
+        "정지민": 3.5
+      },
+      "order": 10,
+      "watchedBy": [
+        "정지민",
+        "최영서",
+        "서우석"
+      ],
+      "genre": "드라마 · 범죄",
+      "originalTitle": "Trainspotting",
+      "reviews": [
+        {
+          "date": "2026-11-13",
+          "member": "정지민",
+          "text": "d/dt [ e^(Idiots * t) ] = Idiots * e^(Idiots * t)",
+          "id": "rev-1794576312144"
+        }
+      ],
+      "id": "m-10",
+      "notes": "",
+      "runtime": "94분"
+    },
+    {
+      "roundTitle": "3회차 - '4주간의 백일몽' (서우석 왈)",
+      "id": "m-11",
+      "ratings": {
+        "서우석": 5,
+        "주원우": 4.5,
+        "최영서": 4.5,
+        "정지민": 4.5
+      },
+      "title": "8과 1/2",
+      "roundId": "round-3",
+      "originalTitle": "8½ (Otto e mezzo)",
+      "status": "완료",
+      "poster": "https://image.tmdb.org/t/p/w500/8ShY9iLtn7cvNYdgYLmmc1yVDrm.jpg",
+      "director": "페데리코 펠리니",
+      "notes": "",
+      "year": "1963",
+      "deadline": "2026-11-08",
+      "watchedBy": [
+        "서우석",
+        "주원우",
+        "최영서",
+        "정지민"
+      ],
+      "runtime": "138분",
+      "reviews": [
+        {
+          "date": "2026-11-13",
+          "member": "정지민",
+          "id": "rev-1794576338443",
+          "text": "나의 생은 미친 듯이 사랑을 찾아 헤매었으나 단 한 번도 스스로를 사랑하지 않았노라  -질투는 나의 힘 / 기형도"
+        }
+      ],
+      "order": 11,
+      "genre": "드라마 · 판타지",
+      "type": "주간 영화"
+    },
+    {
+      "originalTitle": "Stalker (Сталкер)",
+      "notes": "",
+      "roundTitle": "3회차 - '4주간의 백일몽' (서우석 왈)",
+      "year": "1979",
+      "runtime": "162분",
+      "reviews": [
+        {
+          "id": "rev-1794575881594",
+          "member": "정지민",
+          "date": "2026-11-13",
+          "text": "희망도 실천되어야 하는 무엇이고, 그럼으로써 우리는 무엇인가를 다시 실천할 수 있게 된다네  -"
+        }
+      ],
+      "status": "완료",
+      "director": "안드레이 타르코프스키",
+      "deadline": "2026-11-15",
+      "order": 12,
+      "poster": "https://image.tmdb.org/t/p/w500/mzJxTxIODATNaYUwyJ2C2XPkhXW.jpg",
+      "genre": "SF · 드라마 · 철학",
+      "watchedBy": [
+        "서우석",
+        "정지민",
+        "주원우",
+        "최영서"
+      ],
+      "type": "주간 영화",
+      "ratings": {
+        "주원우": 3,
+        "최영서": null,
+        "서우석": 5,
+        "정지민": 3.5
+      },
+      "title": "잠입자",
+      "roundId": "round-3",
+      "id": "m-12"
+    },
+    {
+      "watchedBy": [
+        "정지민",
+        "최영서",
+        "주원우",
+        "서우석"
+      ],
+      "notes": "",
+      "runtime": "120분",
+      "reviews": [
+        {
+          "id": "rev-1796566998808",
+          "date": "2026-12-06",
+          "member": "정지민",
+          "text": "이상한 나라의 제프리"
+        }
+      ],
+      "order": 13,
+      "id": "m-13",
+      "genre": "미스터리 · 스릴러",
+      "ratings": {
+        "정지민": 4,
+        "주원우": 4.5,
+        "서우석": 4,
+        "최영서": 4.5
+      },
+      "title": "블루 벨벳",
+      "originalTitle": "Blue Velvet",
+      "roundId": "round-3",
+      "status": "완료",
+      "year": "1986",
+      "type": "주간 영화",
+      "director": "데이비드 린치",
+      "poster": "https://image.tmdb.org/t/p/w500/ad5xNQg53japfM6zHXinqPpOg25.jpg",
+      "deadline": "2026-11-22",
+      "roundTitle": "3회차 - '4주간의 백일몽' (서우석 왈)"
+    },
+    {
+      "ratings": {
+        "최영서": null,
+        "주원우": 5,
+        "서우석": 4,
+        "정지민": 3
+      },
+      "type": "주간 영화",
+      "status": "완료",
+      "notes": "",
+      "roundId": "round-3",
+      "director": "대런 애러노프스키",
+      "genre": "드라마",
+      "poster": "https://image.tmdb.org/t/p/w500/nOd6vjEmzCT0k4VYqsA2hwyi87C.jpg",
+      "year": "2000",
+      "deadline": "2026-11-29",
+      "order": 14,
+      "originalTitle": "Requiem for a Dream",
+      "runtime": "102분",
+      "title": "레퀴엠",
+      "reviews": [
+        {
+          "id": "rev-1797565604922",
+          "member": "정지민",
+          "text": "시간이 지나고 보니 좋은 인상은 많이 휘발되고, 불쾌한 기억은 그대로 남았다",
+          "date": "2026-12-18"
+        }
+      ],
+      "roundTitle": "3회차 - '4주간의 백일몽' (서우석 왈)",
+      "watchedBy": [
+        "최영서",
+        "주원우",
+        "서우석",
+        "정지민"
+      ],
+      "id": "m-14"
+    },
+    {
+      "type": "대면 모임",
+      "roundId": "round-3",
+      "ratings": {
+        "주원우": null,
+        "서우석": null,
+        "최영서": null,
+        "정지민": null
+      },
+      "roundTitle": "3회차 - '4주간의 백일몽' (서우석 왈)",
+      "id": "m-15",
+      "watchedBy": [],
+      "title": "(미정 - 3회차 대면 모임)",
+      "year": "2026",
+      "reviews": [],
+      "genre": "대면 모임",
+      "runtime": "-",
+      "poster": "",
+      "order": 15,
+      "status": "완료",
+      "deadline": "2026-12-05",
+      "originalTitle": "Offline Screening & Gathering",
+      "director": "서우석 호스트 픽 예정",
+      "isPlaceholder": true,
+      "notes": "이치에 6시~"
+    },
+    {
+      "order": 16,
+      "genre": "판타지 · 드라마",
+      "id": "m-16",
+      "reviews": [
+        {
+          "text": "네가 남긴 상처보다 네 얼굴에 남은 흉터를 먼저 어루만지는 마음이다",
+          "member": "정지민",
+          "id": "rev-1796567116027",
+          "date": "2026-12-06"
+        }
+      ],
+      "notes": "카드를 클릭해 영화를 검색하고 배정해보세요",
+      "runtime": "105분",
+      "roundTitle": "4회차 - 사랑의 형태는 무한하다",
+      "watchedBy": [
+        "정지민",
+        "서우석",
+        "주원우",
+        "최영서"
+      ],
+      "year": "1990",
+      "poster": "https://image.tmdb.org/t/p/w500/ePuSSqXxLuOR7cQz70QsGlx3wsy.jpg",
+      "originalTitle": "Edward Scissorhands",
+      "roundId": "round-4",
+      "title": "가위손",
+      "status": "완료",
+      "deadline": "2026-12-06",
+      "isPlaceholder": false,
+      "director": "팀 버튼",
+      "ratings": {
+        "정지민": 4.5,
+        "주원우": 4.5,
+        "서우석": 3.5,
+        "최영서": 4.5
+      },
+      "type": "주간 영화"
+    },
+    {
+      "reviews": [],
+      "originalTitle": "La Pianiste",
+      "year": "2001",
+      "order": 17,
+      "runtime": "131분",
+      "isPlaceholder": false,
+      "genre": "드라마 · 로맨스",
+      "poster": "https://image.tmdb.org/t/p/w500/hx0RQpS262xCtc7qgVA3ynJ9Qmk.jpg",
+      "notes": "",
+      "status": "완료",
+      "watchedBy": [
+        "주원우",
+        "서우석",
+        "최영서",
+        "정지민"
+      ],
+      "type": "주간 영화",
+      "roundId": "round-4",
+      "id": "m-17",
+      "ratings": {
+        "정지민": null,
+        "주원우": 4,
+        "서우석": 4.5,
+        "최영서": 5
+      },
+      "deadline": "2026-12-13",
+      "title": "피아니스트",
+      "director": "미하엘 하네케",
+      "roundTitle": "4회차 - 사랑의 형태는 무한하다"
+    },
+    {
+      "genre": "드라마 · 로맨스",
+      "director": "짐 자무쉬",
+      "status": "진행 중",
+      "isPlaceholder": false,
+      "deadline": "2026-12-20",
+      "type": "주간 영화",
+      "reviews": [],
+      "runtime": "123분",
+      "order": 18,
+      "originalTitle": "Only Lovers Left Alive",
+      "roundTitle": "4회차 - 사랑의 형태는 무한하다",
+      "id": "m-18",
+      "watchedBy": [],
+      "year": "2013",
+      "notes": "",
+      "poster": "https://image.tmdb.org/t/p/w500/1UebJE3UB6gKA56tdcEUBxtCfH4.jpg",
+      "ratings": {
+        "서우석": null,
+        "최영서": null,
+        "주원우": null,
+        "정지민": null
+      },
+      "roundId": "round-4",
+      "title": "오직 사랑하는 이들만이 살아남는다"
+    },
+    {
+      "watchedBy": [],
+      "deadline": "2026-12-27",
+      "reviews": [],
+      "runtime": "120분",
+      "director": "루카 구아다니노",
+      "poster": "https://image.tmdb.org/t/p/w500/4P1sR6NqjFQW8smeFvYzV3mqnva.jpg",
+      "isPlaceholder": false,
+      "status": "예정",
+      "originalTitle": "Io sono l'amore",
+      "id": "m-19",
+      "title": "아이 엠 러브",
+      "genre": "드라마",
+      "roundId": "round-4",
+      "type": "주간 영화",
+      "ratings": {
+        "정지민": null,
+        "주원우": null,
+        "서우석": null,
+        "최영서": null
+      },
+      "order": 19,
+      "year": "2010",
+      "notes": "",
+      "roundTitle": "4회차 - 사랑의 형태는 무한하다"
+    },
+    {
+      "year": "2026",
+      "notes": "",
+      "roundTitle": "4회차 - 사랑의 형태는 무한하다",
+      "deadline": "2027-01-01",
+      "director": "드니 빌뇌브",
+      "id": "m-20",
+      "order": 20,
+      "roundId": "round-4",
+      "genre": "SF · 모험",
+      "ratings": {
+        "정지민": null,
+        "주원우": null,
+        "서우석": null,
+        "최영서": null
+      },
+      "watchedBy": [],
+      "type": "대면 모임",
+      "title": "듄: 파트 3",
+      "poster": "https://image.tmdb.org/t/p/w500/9gbBQGNb9q5HEEbU69uyxcwR1r.jpg",
+      "originalTitle": "Dune: Part Three",
+      "isPlaceholder": false,
+      "runtime": "151분",
+      "reviews": [],
+      "status": "예정"
+    }
+  ],
+  "rounds": [
+    {
+      "title": "1회차 - 최애 영화 공유하기",
+      "number": 1,
+      "host": "코어 멤버 전원",
+      "period": "2026.08 - 2026.09",
+      "id": "round-1"
+    },
+    {
+      "id": "round-2",
+      "period": "2026.10 - 2026.11",
+      "title": "2회차 - 영서가 보고싶은 영화들",
+      "host": "최영서",
+      "number": 2
+    },
+    {
+      "title": "3회차 - '4주간의 백일몽' (서우석 왈)",
+      "period": "2026.11 - 2026.12",
+      "host": "서우석",
+      "number": 3,
+      "id": "round-3"
+    },
+    {
+      "title": "4회차 - 사랑의 형태는 무한하다",
+      "period": "2026.12 - 2027.01",
+      "host": "주원우",
+      "id": "round-4",
+      "number": 4
+    }
+  ],
+  "members": [
+    "정지민",
+    "최영서",
+    "주원우",
+    "서우석"
+  ],
+  "exportedAt": "2026-12-18T03:51:35.873Z"
+}
