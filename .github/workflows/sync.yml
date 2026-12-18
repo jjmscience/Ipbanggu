@@ -1,0 +1,33 @@
+name: Watcha Pedia Auto Sync
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # 6시간마다 자동 실행
+  workflow_dispatch:       # Actions 탭에서 수동 실행 버튼 활성화
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 코드 가져오기
+        uses: actions/checkout@v4
+
+      - name: 파이썬 설치
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: requests 라이브러리 설치
+        run: pip install requests
+
+      - name: 왓챠피디아 별점 수집 실행
+        env:
+          WATCHA_COOKIE: ${{ secrets.WATCHA_COOKIE }}
+        run: python scripts/sync_watcha.py
+
+      - name: 수집된 JSON 파일 자동 저장
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add data/watcha_feed.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update Watcha Pedia ratings" && git push)
